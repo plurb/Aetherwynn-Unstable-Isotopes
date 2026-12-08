@@ -7,28 +7,28 @@
 
 ## Fighter
 
-| Level | Proficiency | Abilities                                     | Fighting Styles | Stamina | Exploits | Max Exploit Level |
-| ----: | ----------: | :-------------------------------------------- | --------------: | ------: | -------: | ----------------: |
-|     1 |          +2 | Fighting Styles, Exploits, Bonus Feat         |               1 |       1 |        2 |               1st |
-|     2 |          +2 | Action Surge (x1)                             |               1 |       2 |        3 |               1st |
-|     3 |          +2 | Martial Archetype                             |               2 |       3 |        4 |               1st |
-|     4 |          +2 | Ability Score Increase, Feat                  |               2 |       4 |        5 |               1st |
-|     5 |          +3 | Multiattack (2)                               |               3 |       5 |        6 |               2nd |
-|     6 |          +3 | Enhanced Strikes, Bonus Feat                  |               3 |       6 |        7 |               2nd |
-|     7 |          +3 | Archetype Ability                             |               3 |       7 |        8 |               2nd |
-|     8 |          +3 | Ability Score Increase, Feat                  |               3 |       8 |        9 |               2nd |
-|     9 |          +4 | Legendary Might (x1)                          |               4 |       9 |       10 |               3rd |
-|    10 |          +4 | Archetype Ability                             |               4 |      10 |       11 |               3rd |
-|    11 |          +4 | Multiattack (3)                               |               4 |      11 |       12 |               3rd |
-|    12 |          +4 | Ability Score Increase, Feat                  |               4 |      12 |       13 |               3rd |
-|    13 |          +5 | Legendary Might (x2)                          |               4 |      13 |       14 |               4th |
-|    14 |          +5 | Additional Ability Score Increase, Bonus Feat |               5 |      14 |       15 |               4th |
-|    15 |          +5 | Archetype Ability                             |               5 |      15 |       16 |               4th |
-|    16 |          +5 | Ability Score Increase, Feat                  |               5 |      16 |       17 |               4th |
-|    17 |          +6 | Multiattack (4), Legendary Might (x3)         |               5 |      17 |       18 |               5th |
-|    18 |          +6 | Archetype Ability, Action Surge (x2)          |               6 |      18 |       19 |               5th |
-|    19 |          +6 | Ability Score Increase, Feat                  |               6 |      19 |       20 |               5th |
-|    20 |          +6 | Fighter Capstone Feat                         |               6 |      20 |       20 |               5th |
+| Level | Proficiency | Abilities                                     | Exploits |
+| ----: | ----------: | :-------------------------------------------- | -------: |
+|     1 |          +2 | Exploits, Tactical Mind, Bonus Feat           |        3 |
+|     2 |          +2 | Action Surge (x1)                             |        3 |
+|     3 |          +2 | Martial Archetype                             |        3 |
+|     4 |          +2 | Ability Score Increase, Feat                  |        4 |
+|     5 |          +3 | Multiattack (2)                               |        4 |
+|     6 |          +3 | Enhanced Strikes, Bonus Feat                  |        4 |
+|     7 |          +3 | Archetype Ability                             |        4 |
+|     8 |          +3 | Ability Score Increase, Feat                  |        5 |
+|     9 |          +4 | Legendary Might (x1)                          |        5 |
+|    10 |          +4 | Archetype Ability                             |        5 |
+|    11 |          +4 | Multiattack (3), Action Surge (x2)            |        5 |
+|    12 |          +4 | Ability Score Increase, Feat                  |        6 |
+|    13 |          +5 | Legendary Might (x2)                          |        6 |
+|    14 |          +5 | Additional Ability Score Increase, Bonus Feat |        6 |
+|    15 |          +5 | Archetype Ability                             |        6 |
+|    16 |          +5 | Ability Score Increase, Feat                  |        7 |
+|    17 |          +6 | Multiattack (4), Legendary Might (x3)         |        7 |
+|    18 |          +6 | Archetype Ability, Action Surge (x3)          |        7 |
+|    19 |          +6 | Ability Score Increase, Feat                  |        8 |
+|    20 |          +6 | Fighter Capstone Feat                         |        8 |
 
 ---
 
@@ -84,21 +84,12 @@ You know `X` "Fighting Styles" from *[Fighter Fighting Styles]*, where `X = the 
 
 You gain the following attributes and abilities.
 
-### Stamina Points
-*Attribute (Fighter, Exploits, Stamina Points)*  
-
-> *You have stamina greater than a common soldier, allowing you to perform exploits greater than an ordinary warrior.*
-
-You have a number of "Stamina Points" equal to the number shown in the "Stamina" column of the "Fighter" table.
-
-You regain half your expended "Stamina Points" (rounded up) when you finish a *Short Rest*, and all expended "Stamina Points" when you finish a *Long Rest*.
-
 ### Exploits Known
 *Attribute (Fighter, Exploits)*  
 
-You know `X` Exploits from the *[Fighter Exploit List]*, where `X = the number shown in the "Exploits Known" column of the Fighter table`. To learn a Exploit, you must be able to learn Exploits of its level, as well as meet any other prerequisites (listed under **Pre-requisites** in the tags of the Exploit's entry).
+You know `X` "Exploits" from the *[Fighter Exploit List]*, where `X = the number shown in the "Exploits Known" column of the Fighter table`. To learn an "Exploit", you must  meet all prerequisites (listed under **Pre-requisites** in the tags of the Exploit's entry).
 
-Whenever you gain a Fighter Level, you can replace one of the Exploits you learnt from this class with another Exploit from the *Fighter Exploit List*.
+Whenever you gain a *Fighter* level, you can replace one of the "Exploits" you learnt from this class with another "Exploit" from the *[Fighter Exploit List]*.
 
 ### Exploit Ability
 *Attribute (Fighter, Exploits)*  
@@ -107,6 +98,17 @@ If one of your "Exploits" requires you to make an *Exploit Attack*, or a creatur
 
 **Exploit Attack Modifier** = `your Proficiency Bonus + your Strength or Dexterity modifier (your choice)`  
 **Exploit DC** = `8 + your Proficiency Bonus + your Strength or Dexterity modifier (your choice)`  
+
+---
+
+## Tactical Mind
+*1st-level Ability (Fighter)*  
+
+🔷 or ⚡ **(`X`/short rest)** — Choose one:
+* You gain a `+1d10` bonus on the next *Check* you make.
+* *Re-charge* one *Fighter* "Exploit" you know.
+
+Where `X = your Proficiency Bonus`.
 
 ---
 
@@ -122,9 +124,9 @@ You earn an additional "Feat". This "Feat" can be a "Martial" or "Fighter Feat".
 
 > *You can momentarily push yourself beyond human limits.*
 
-◻️ **(`X`/short rest, 1/turn)** — You may take an additional 🔷 this turn. You may use this 🔷 to "Attack", even if you have already "Attacked" this turn.
+◻️ **(`X`/short rest, 1/turn)** — You gain one additional 🔷 this turn.
 
-Where `X = 1` at 2nd level in the class, and `X = 2` at 18th level in this class.
+Where `X = 1` at 2nd level, `X = 2` at 11th level, and `X = 3` at 18th level in this class.
 
 <!-- At 5th-level in this class, if you use the additional 🔷 from this ability to "Attack", you may still use "Multiattack", even if you have already used "Multiattack" this turn. -->
 
@@ -139,7 +141,6 @@ Choose one of the following Martial Archetypes:
 
 | Martial Archetype | Source                  |
 | :---------------- | :---------------------- |
-| Arcane Knight     | Unstable Isotopes (0.0) |
 | Battle Master     | Unstable Isotopes (0.0) |
 | Bodyguard         | Unstable Isotopes (0.0) |
 | Cataphract        | Unstable Isotopes (0.0) |
@@ -174,7 +175,7 @@ You earn a "Feat". This "Feat" can be either a "General", "Martial", or "Fighter
 
 > *You can strike with inhuman speed.*
 
-🔷 **(1/turn)** — Make `X` *Weapon Attacks* using a "Weapon" you are wielding.
+🔷 **(1/turn)** — Make up to `X` *Weapon Attacks* using a "Weapon" you are wielding or "Unarmed Strikes".
 
 Where `X = 2` starting at 5th level, `X = 3` starting at 11th level, and `X = 4` starting at 17th level in this class.
 
@@ -190,7 +191,10 @@ Where `X = 2` starting at 5th level, `X = 3` starting at 11th level, and `X = 4`
 ## Legendary Might
 *9th-level Ability (Fighter)*  
 
-◻️ **(`X`/long rest)** — If an *Attack* succeeds against you, you may cause the *Attack* to fail instead.
+⚡ **(`X`/long rest)** — Choose one:
+* If an *Attack* you made against another *Creature* fails, you may increase that *Attack's* level of success against that *Creature* by one.
+* If an *Attack* made against you succeeds, you may decrease that *Attack's* level of success against you by one.
+* Increase the level of success of a *Check* you made by one.
 
 Where `X = 1` starting at 9th level in this class, `X = 2` starting at 13th level in this class, and `X = 3` starting at 17th level in this class.
 
@@ -206,7 +210,7 @@ Increase one *Ability Score* of your choice by `2`, or increase two *Ability Sco
 ## Fighter Capstone Feat
 *20th-level Ability (Fighter)*  
 
-...
+Choose a *Fighter Capstone Feat* from the list, or a "Martial" or "Fighter" "Feat"
 
 ---
 
